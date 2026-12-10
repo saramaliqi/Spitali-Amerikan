@@ -1,0 +1,172 @@
+/* Variablat kryesorë të ngjyrave */
+:root {
+    --primary: #0f4c81;
+    --primary-dark: #093256;
+    --accent: #008080;
+    --bg-page: #f5f8fb;
+    --bg-card: #ffffff;
+    --text-main: #1e293b;
+    --text-muted: #526071;
+    --border-light: #e2e8f0;
+    --shadow-sm: 0 2px 8px rgba(15, 76, 129, 0.06);
+    --shadow-md: 0 10px 24px rgba(15, 76, 129, 0.12);
+    --radius: 12px;
+}
+
+/* Reset bazë */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: var(--bg-page);
+    color: var(--text-main);
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header / Menuja e Navigimit */
+header {
+    background-color: var(--bg-card);
+    border-bottom: 1px solid var(--border-light);
+    padding: 1rem 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: var(--shadow-sm);
+}
+
+.logo {
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: var(--primary);
+    letter-spacing: -0.02em;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--text-main);
+    font-weight: 500;
+    font-size: 0.98rem;
+    padding: 0.35rem 0;
+    border-bottom: 2px solid transparent;
+    transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+nav a:hover,
+nav a[href="departamentet.html"] {
+    color: var(--primary);
+    border-bottom-color: var(--accent);
+}
+
+/* Seksioni i Departamenteve */
+.services {
+    flex: 1;
+    max-width: 1280px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 3rem 6% 4rem;
+}
+
+.services h2 {
+    text-align: center;
+    font-size: clamp(1.75rem, 3vw, 2.25rem);
+    color: var(--primary-dark);
+    margin-bottom: 2.5rem;
+    position: relative;
+    padding-bottom: 0.75rem;
+}
+
+.services h2::after {
+    content: "";
+    display: block;
+    width: 64px;
+    height: 4px;
+    background-color: var(--accent);
+    border-radius: 999px;
+    margin: 0.65rem auto 0;
+}
+
+/* Rrjeta e Kartelave */
+.service-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+    gap: 1.5rem;
+}
+
+.card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-light);
+    border-top: 4px solid var(--primary);
+    border-radius: var(--radius);
+    padding: 1.5rem;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    transition: transform 0.22s ease, box-shadow 0.22s ease, border-top-color 0.22s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+    border-top-color: var(--accent);
+}
+
+.card h3 {
+    font-size: 1.2rem;
+    color: var(--primary-dark);
+    font-weight: 650;
+}
+
+.card p {
+    font-size: 0.95rem;
+    color: var(--text-muted);
+}
+
+/* Footer */
+footer {
+    background-color: var(--primary-dark);
+    color: #e2e8f0;
+    text-align: center;
+    padding: 1.5rem 6%;
+    font-size: 0.9rem;
+}
+
+/* Përshtatje për ekrane të vegjël */
+@media (max-width: 640px) {
+    header {
+        padding: 1rem 5%;
+    }
+
+    nav {
+        gap: 1rem;
+    }
+
+    .services {
+        padding: 2rem 5% 3rem;
+    }
+
+    .service-cards {
+        grid-template-columns: 1fr;
+    }
+}
