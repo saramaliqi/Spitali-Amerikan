@@ -1,19 +1,17 @@
-/* Variablat kryesorë të ngjyrave */
+/* Spitali Amerikan - faqja e departamenteve */
+
 :root {
-    --primary: #0f4c81;
-    --primary-dark: #093256;
-    --accent: #008080;
-    --bg-page: #f5f8fb;
-    --bg-card: #ffffff;
-    --text-main: #1e293b;
-    --text-muted: #526071;
-    --border-light: #e2e8f0;
-    --shadow-sm: 0 2px 8px rgba(15, 76, 129, 0.06);
-    --shadow-md: 0 10px 24px rgba(15, 76, 129, 0.12);
-    --radius: 12px;
+    --ink: #13242f;
+    --ink-soft: #4a5b66;
+    --blue: #17507a;
+    --blue-deep: #0d3452;
+    --paper: #f2f5f6;
+    --white: #ffffff;
+    --line: #cfd8dd;
+    --emergency: #c4262e;
+    --maxw: 1200px;
 }
 
-/* Reset bazë */
 *,
 *::before,
 *::after {
@@ -22,151 +20,206 @@
     padding: 0;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
-    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    background-color: var(--bg-page);
-    color: var(--text-main);
-    line-height: 1.6;
+    font-family: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+    background: var(--paper);
+    color: var(--ink);
+    line-height: 1.55;
     min-height: 100vh;
     display: flex;
     flex-direction: column;
 }
 
-/* Header / Menuja e Navigimit */
+/* ---------- Header ---------- */
+
 header {
-    background-color: var(--bg-card);
-    border-bottom: 1px solid var(--border-light);
-    padding: 1rem 6%;
+    background: var(--blue-deep);
+    color: var(--white);
+    padding: 0.9rem max(5%, calc((100% - var(--maxw)) / 2));
     display: flex;
     align-items: center;
     justify-content: space-between;
     flex-wrap: wrap;
-    gap: 1rem;
+    gap: 0.75rem 2rem;
     position: sticky;
     top: 0;
     z-index: 100;
-    box-shadow: var(--shadow-sm);
 }
 
 .logo {
-    font-size: 1.35rem;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.4rem;
     font-weight: 700;
-    color: var(--primary);
-    letter-spacing: -0.02em;
+    letter-spacing: 0.01em;
 }
 
 nav {
     display: flex;
-    align-items: center;
     flex-wrap: wrap;
-    gap: 1.5rem;
+    gap: 0.25rem 1.75rem;
 }
 
 nav a {
+    color: #c9dbe8;
     text-decoration: none;
-    color: var(--text-main);
-    font-weight: 500;
-    font-size: 0.98rem;
-    padding: 0.35rem 0;
+    font-size: 0.97rem;
+    padding: 0.4rem 0;
     border-bottom: 2px solid transparent;
-    transition: color 0.2s ease, border-color 0.2s ease;
 }
 
-nav a:hover,
-nav a[href="departamentet.html"] {
-    color: var(--primary);
-    border-bottom-color: var(--accent);
+nav a:hover {
+    color: var(--white);
 }
 
-/* Seksioni i Departamenteve */
+nav a[href="departments.html"] {
+    color: var(--white);
+    border-bottom-color: var(--white);
+}
+
+a:focus-visible {
+    outline: 3px solid #8cc4ee;
+    outline-offset: 3px;
+}
+
+/* ---------- Seksioni ---------- */
+
 .services {
     flex: 1;
-    max-width: 1280px;
     width: 100%;
+    max-width: var(--maxw);
     margin: 0 auto;
-    padding: 3rem 6% 4rem;
+    padding: 3.5rem 5% 5rem;
 }
 
 .services h2 {
-    text-align: center;
-    font-size: clamp(1.75rem, 3vw, 2.25rem);
-    color: var(--primary-dark);
-    margin-bottom: 2.5rem;
-    position: relative;
-    padding-bottom: 0.75rem;
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 700;
+    font-size: clamp(2rem, 4.5vw, 3.25rem);
+    line-height: 1.1;
+    letter-spacing: -0.015em;
+    color: var(--blue-deep);
+    max-width: 14ch;
+    margin-bottom: 3rem;
 }
 
-.services h2::after {
-    content: "";
-    display: block;
-    width: 64px;
-    height: 4px;
-    background-color: var(--accent);
-    border-radius: 999px;
-    margin: 0.65rem auto 0;
-}
+/* ---------- Lista e departamenteve ----------
+   Pa karta me hije: çdo departament është një rresht në një katalog. */
 
-/* Rrjeta e Kartelave */
 .service-cards {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
-    gap: 1.5rem;
+    grid-template-columns: repeat(3, 1fr);
+    column-gap: 3rem;
+    border-top: 2px solid var(--ink);
 }
 
 .card {
-    background-color: var(--bg-card);
-    border: 1px solid var(--border-light);
-    border-top: 4px solid var(--primary);
-    border-radius: var(--radius);
-    padding: 1.5rem;
-    box-shadow: var(--shadow-sm);
-    display: flex;
-    flex-direction: column;
-    gap: 0.6rem;
-    transition: transform 0.22s ease, box-shadow 0.22s ease, border-top-color 0.22s ease;
+    position: relative;
+    padding: 1.2rem 0 1.3rem 1rem;
+    border-bottom: 1px solid var(--line);
+    transition: background-color 0.2s ease;
+}
+
+/* shirit i majtë shfaqet vetëm kur kalon kursori */
+.card::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 3px;
+    background: var(--blue);
+    transform: scaleY(0);
+    transform-origin: top;
+    transition: transform 0.2s ease;
 }
 
 .card:hover {
-    transform: translateY(-4px);
-    box-shadow: var(--shadow-md);
-    border-top-color: var(--accent);
+    background: var(--white);
+}
+
+.card:hover::before {
+    transform: scaleY(1);
 }
 
 .card h3 {
+    font-family: Georgia, "Times New Roman", serif;
     font-size: 1.2rem;
-    color: var(--primary-dark);
-    font-weight: 650;
+    font-weight: 700;
+    color: var(--blue-deep);
+    margin-bottom: 0.25rem;
 }
 
 .card p {
-    font-size: 0.95rem;
-    color: var(--text-muted);
+    font-size: 0.93rem;
+    color: var(--ink-soft);
+    max-width: 38ch;
 }
 
-/* Footer */
+/* Urgjenca: e vetmja gjë me ngjyrë të kuqe në faqe.
+   (Është kartela e 21-të; nëse ndryshon radhitja, ndrysho numrin.) */
+.card:nth-child(21) {
+    background: var(--emergency);
+    border-bottom-color: var(--emergency);
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+}
+
+.card:nth-child(21)::before {
+    display: none;
+}
+
+.card:nth-child(21) h3,
+.card:nth-child(21) p {
+    color: var(--white);
+}
+
+.card:nth-child(21):hover {
+    background: #a81f26;
+}
+
+/* ---------- Footer ---------- */
+
 footer {
-    background-color: var(--primary-dark);
-    color: #e2e8f0;
-    text-align: center;
-    padding: 1.5rem 6%;
-    font-size: 0.9rem;
+    background: var(--ink);
+    color: #aebcc5;
+    padding: 1.5rem max(5%, calc((100% - var(--maxw)) / 2));
+    font-size: 0.88rem;
 }
 
-/* Përshtatje për ekrane të vegjël */
-@media (max-width: 640px) {
-    header {
-        padding: 1rem 5%;
-    }
+/* ---------- Responsive ---------- */
 
-    nav {
-        gap: 1rem;
+@media (max-width: 960px) {
+    .service-cards {
+        grid-template-columns: repeat(2, 1fr);
+        column-gap: 2rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .service-cards {
+        grid-template-columns: 1fr;
     }
 
     .services {
-        padding: 2rem 5% 3rem;
+        padding-top: 2.25rem;
     }
 
-    .service-cards {
-        grid-template-columns: 1fr;
+    .services h2 {
+        margin-bottom: 2rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    .card,
+    .card::before {
+        transition: none;
     }
 }
