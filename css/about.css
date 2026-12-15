@@ -238,3 +238,37 @@ footer{
         transition: none;
     }
 }
+.faq-question {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+.faq-question::after {
+    content: "+";
+    font-size: 1.3rem;
+}
+
+.faq-question[aria-expanded="true"]::after {
+    content: "−";
+}
+
+#back-to-top {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 45px;
+    height: 45px;
+    background-color: #0d3452;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    font-size: 1.5rem;
+    cursor: pointer;
+    display: none;
+}
+
+#back-to-top:hover {
+    background-color: #17507a;
+}
