@@ -1,0 +1,165 @@
+.doctors-page {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    color: #18324b;
+    background: #f6f9fc;
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+}
+
+.doctors-page *,
+.doctors-page *::before,
+.doctors-page *::after {
+    box-sizing: border-box;
+}
+
+.doctors-wrap {
+    width: min(1100px, calc(100% - 40px));
+    margin-inline: auto;
+}
+
+.doctors-header {
+    background: #fff;
+    border-bottom: 1px solid #dce7f1;
+}
+
+.doctors-header-inner,
+.doctors-header nav {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px 18px;
+}
+
+.doctors-header-inner {
+    justify-content: space-between;
+    padding-block: 14px;
+}
+
+.doctors-header .logo {
+    font-weight: 700;
+}
+
+.doctors-header nav a {
+    display: inline-block;
+    padding: 7px 9px;
+    border-radius: 6px;
+    color: #225177;
+    text-decoration: none;
+}
+
+.doctors-header nav a:hover,
+.doctors-header nav a[aria-current="page"] {
+    color: #164a75;
+    background: #e6f0fa;
+}
+
+.doctors-header nav a:focus-visible {
+    outline: 2px solid #225177;
+    outline-offset: 2px;
+}
+
+.doctors-page main {
+    flex: 1;
+}
+
+.doctors-intro {
+    padding-block: clamp(26px, 5vw, 52px);
+    background: #eaf3fb;
+    border-bottom: 1px solid #dce7f1;
+}
+
+.doctors-intro h1 {
+    margin: 0 0 6px;
+    font-size: clamp(1.9rem, 4vw, 2.75rem);
+    line-height: 1.15;
+}
+
+.doctors-intro p,
+.doctors-note {
+    margin: 0;
+    color: #455d72;
+}
+
+.doctors-directory {
+    padding-block: 28px 48px;
+}
+
+.doctors-directory h2 {
+    margin: 0 0 4px;
+    font-size: 1.45rem;
+}
+
+.doctor-list {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+    margin: 20px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.doctor-card {
+    height: 100%;
+    overflow: hidden;
+    background: #fff;
+    border: 1px solid #dce7f1;
+    border-radius: 10px;
+}
+
+.doctor-card img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    object-position: center top;
+    background: #e6eff8;
+}
+
+.doctor-details {
+    padding: 14px 16px 16px;
+}
+
+.doctor-details h3 {
+    margin: 0 0 5px;
+    font-size: 1.1rem;
+}
+
+.doctor-details p {
+    margin: 0;
+    color: #455d72;
+}
+
+.doctor-details .doctor-department {
+    margin-top: 9px;
+    color: #24547b;
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.doctors-footer {
+    background: #fff;
+    border-top: 1px solid #dce7f1;
+    color: #455d72;
+    font-size: 0.875rem;
+}
+
+@media (max-width: 900px) {
+    .doctor-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 510px) {
+    .doctor-list {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .doctors-header-inner {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}

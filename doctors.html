@@ -3,38 +3,84 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Njihuni me stafin mjekësor dhe fushat e specializimit në Spitalin Amerikan.">
+    <meta name="description" content="Njihuni me stafin mjekësor dhe specializimet në Spitalin Amerikan.">
     <title>Stafi mjekësor - Spitali Amerikan</title>
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/doctors.css">
 </head>
-<body>
-    <header>
-        <div class="logo">🏥 Spitali Amerikan</div>
-        <nav aria-label="Menuja kryesore">
-            <a href="index.html">Kryefaqja</a>
-            <a href="departments.html">Departamentet</a>
-            <a href="doctors.html" aria-current="page">Stafi</a>
-        </nav>
+<body class="doctors-page">
+    <header class="doctors-header">
+        <div class="doctors-wrap doctors-header-inner">
+            <div class="logo">🏥 Spitali Amerikan</div>
+            <nav aria-label="Menuja kryesore">
+                <a href="index.html">Kryefaqja</a>
+                <a href="departments.html">Departamentet</a>
+                <a href="doctors.html" aria-current="page">Stafi</a>
+            </nav>
+        </div>
     </header>
 
     <main>
-        <section class="hero" aria-labelledby="titulli-stafit">
-            <h1 id="titulli-stafit">Stafi mjekësor</h1>
-            <p>Njihuni me ekipin mjekësor të Spitalit Amerikan dhe fushat ku punon.</p>
+        <section class="doctors-intro" aria-labelledby="titulli-stafit">
+            <div class="doctors-wrap">
+                <h1 id="titulli-stafit">Stafi mjekësor</h1>
+                <p>Njihuni me ekipin dhe specializimet e mjekëve.</p>
+            </div>
         </section>
 
-        <section class="services" aria-labelledby="titulli-specializimeve">
-            <h2 id="titulli-specializimeve">Fushat e specializimit</h2>
-            <ul>
-                <li>Kardiologji</li>
-                <li>Pediatri</li>
-                <li>Mjekësi laboratorike</li>
+        <section class="doctors-wrap doctors-directory" aria-labelledby="titulli-ekipit">
+            <h2 id="titulli-ekipit">Mjekët</h2>
+            <p class="doctors-note">Profilet dhe portretet janë shembuj për projektin studentor.</p>
+
+            <ul class="doctor-list">
+                <li>
+                    <article class="doctor-card">
+                        <img src="images/doctors/era.webp" width="760" height="1014" alt="Portret ilustrues i Dr. Era Krasniqit">
+                        <div class="doctor-details">
+                            <h3>Dr. Era Krasniqi</h3>
+                            <p>Kardiologe</p>
+                            <p class="doctor-department">Kardiologji</p>
+                        </div>
+                    </article>
+                </li>
+                <li>
+                    <article class="doctor-card">
+                        <img src="images/doctors/arben.webp" width="760" height="1014" alt="Portret ilustrues i Dr. Arben Gashit">
+                        <div class="doctor-details">
+                            <h3>Dr. Arben Gashi</h3>
+                            <p>Pediatër</p>
+                            <p class="doctor-department">Pediatri</p>
+                        </div>
+                    </article>
+                </li>
+                <li>
+                    <article class="doctor-card">
+                        <img src="images/doctors/nora.webp" width="760" height="1014" alt="Portret ilustrues i Dr. Nora Berishës">
+                        <div class="doctor-details">
+                            <h3>Dr. Nora Berisha</h3>
+                            <p>Mjeke e përgjithshme</p>
+                            <p class="doctor-department">Mjekësi e përgjithshme</p>
+                        </div>
+                    </article>
+                </li>
+                <li>
+                    <article class="doctor-card">
+                        <img src="images/doctors/luan.webp" width="760" height="1014" alt="Portret ilustrues i Dr. Luan Hoxhës">
+                        <div class="doctor-details">
+                            <h3>Dr. Luan Hoxha</h3>
+                            <p>Specialist i mjekësisë laboratorike</p>
+                            <p class="doctor-department">Laborator</p>
+                        </div>
+                    </article>
+                </li>
             </ul>
         </section>
     </main>
 
-    <footer>
-        <p>&copy; 2026 Spitali Amerikan. Të gjitha të drejtat e rezervuara.</p>
+    <footer class="doctors-footer">
+        <div class="doctors-wrap">
+            <p>&copy; 2026 Spitali Amerikan. Të gjitha të drejtat e rezervuara.</p>
+        </div>
     </footer>
 </body>
 </html>
