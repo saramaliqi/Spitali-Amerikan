@@ -1,1 +1,150 @@
+<!DOCTYPE html>
+<html lang="sq">
 
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontakt & Termine | Spitali Amerikan</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header class="site-header">
+
+    <a class="brand" href="index.html">
+      <span>SPITALI <b>AMERIKAN</b></span>
+    </a>
+
+    <button class="menu-toggle" aria-label="Hap menynë">☰</button>
+
+    <nav class="main-nav">
+      <a href="index.html">Kryefaqja</a>
+      <a href="about.html">Rreth nesh</a>
+      <a href="departments.html">Departamentet</a>
+      <a href="staff.html">Stafi</a>
+      <a class="active" href="contact.html">Kontakt</a>
+      <a class="nav-cta" href="#appointment">Rezervo termin ↗</a>
+    </nav>
+
+  </header>
+
+
+  <main>
+
+    <!-- ========== HERO ========== -->
+    <section class="page-hero">
+      <span class="eyebrow">JEMI KËTU PËR JU</span>
+      <h1>
+        Na kontaktoni.<br>
+        <em>Do të jemi pranë jush.</em>
+      </h1>
+      <p>Për informata rreth shërbimeve ose për rezervimin e një termini, kontaktoni ekipin tonë.</p>
+    </section>
+
+
+    <!-- ========== KONTAKTI + FORMULARI ========== -->
+    <section class="section contact-layout">
+
+      <!-- Informacionet e kontaktit -->
+      <div class="contact-info">
+        <span class="eyebrow">INFORMACIONE KONTAKTI</span>
+        <h2>Le të <em>bisedojmë.</em></h2>
+
+        <div class="contact-item">
+          <span>⌖</span>
+          <div>
+            <small>ADRESA</small>
+            <b>Rruga Shkupi, Nr. 25, pranë QKUK-së, Prishtinë</b>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <span>☎</span>
+          <div>
+            <small>TELEFON</small>
+            <b>+383 38 221 661</b>
+            <b>+383 46 221 661</b>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <span>✉</span>
+          <div>
+            <small>EMAIL</small>
+            <b>info-ks@spitaliamerikan.com</b>
+          </div>
+        </div>
+
+        <div class="emergency-box">
+          <b>Urgjenca 24/7</b>
+          <a href="tel:+38349513513">+383 49 513 513</a>
+          <small>Në rast urgjence mjekësore, kontaktoni drejtpërdrejt shërbimin emergjent.</small>
+        </div>
+      </div>
+
+
+      <!-- Formulari i terminit -->
+      <form class="appointment-form" id="appointment">
+        <span class="eyebrow">REZERVIMI I TERMINEVE</span>
+        <h2>Kërko një <em>termin.</em></h2>
+        <p class="form-intro">Plotësoni të dhënat dhe ekipi do të mund t'ju kontaktojë për konfirmim.</p>
+
+        <div class="form-row">
+          <label>
+            Emri dhe mbiemri
+            <input required name="name" placeholder="Shkruani emrin tuaj">
+          </label>
+          <label>
+            Numri i telefonit
+            <input required name="phone" type="tel" placeholder="+383 ...">
+          </label>
+        </div>
+
+        <div class="form-row">
+          <label>
+            Departamenti
+            <select required name="department">
+              <option value="">Zgjidh departamentin</option>
+              <option>Kardiologji</option>
+              <option>Gjinekologji Obstetrikë</option>
+              <option>Pediatri</option>
+              <option>Ortopedi</option>
+              <option>Neurologji</option>
+              <option>Laboratori</option>
+              <option>Tjetër</option>
+            </select>
+          </label>
+          <label>
+            Data e preferuar
+            <input name="date" type="date">
+          </label>
+        </div>
+
+        <label>
+          Mesazhi
+          <textarea name="message" rows="4" placeholder="Shkruani ndonjë informatë shtesë (opsionale)"></textarea>
+        </label>
+
+        <button class="btn btn-dark" type="submit">Dërgo kërkesën ↗</button>
+
+        <p class="form-disclaimer">
+          Ky formular është demonstrues për projektin. Kërkesa nuk dërgohet në sistemin real të spitalit dhe termini nuk konfirmohet automatikisht.
+        </p>
+
+        <p class="form-success" id="formSuccess" role="status"></p>
+      </form>
+
+    </section>
+
+
+    <!-- ========== HARTA ========== -->
+    <section class="map-placeholder">
+      <div>
+        <span class="eyebrow">NA GJENI NË PRISHTINË</span>
+        <h2>Spitali Amerikan</h2>
+        <p>Rruga Shkupi, Nr. 25, pranë QKUK-së, Prishtinë</p>
+        <a class="text-link"
+           href="https://www.google.com/maps/search/?api=1&query=Spitali+Amerikan+Prishtine"
+           target="_blank"
