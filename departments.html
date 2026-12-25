@@ -1,148 +1,134 @@
 <!DOCTYPE html>
 <html lang="sq">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Departamentet - Spitali Amerikan</title>
-    <link rel="stylesheet" href="css\departments.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spitali Amerikan | Departamentet</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="styles/styles.css">
+  <script src="js/data.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/departments.js" defer></script>
 </head>
 <body>
+  <div class="page">
+    <!-- Header-i është i njëjtë në të 5 faqet, ndryshon vetëm klasa "active" -->
+    <header class="site-header">
+      <a class="logo" href="index.html">
+        <img src="assets/icons/logo.png" alt="Spitali Amerikan, kthehu në kryefaqe">
+      </a>
 
-    <!-- Header / Menuja e Navigimit -->
-    <header>
-        <div class="logo">🏥 Spitali Amerikan</div>
-        <nav>
-            <a href="index.html">Kryefaqja</a>
-            <a href="departments.html">Departamentet</a>
-            <a href="#">Stafi</a>
-            <a href="#">Terminet</a>
-            <a href="#">Kontaktet</a>
-             <a href="about.html">Rreth nesh</a>
-        </nav>
+      <nav class="main-nav" id="mainNav" aria-label="Navigimi kryesor">
+        <a href="index.html">Kryefaqja</a>
+        <a class="active" href="departments.html">Departamentet</a>
+        <a href="staff.html">Stafi</a>
+        <a href="about.html">Rreth nesh</a>
+        <a href="contact.html">Terminet</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="button button-primary header-contact" href="contact.html">
+          Na kontakto
+          <span class="button-icon"><img src="assets/icons/phone.png" alt=""></span>
+        </a>
+        <!-- Ky buton shihet vetëm deri në 1000px -->
+        <button class="menu-button" id="menuButton" type="button">
+          <img src="assets/icons/menu.png" alt="">
+          <span id="menuLabel">Menu</span>
+        </button>
+      </div>
     </header>
 
-    <!-- Lista e plotë e Departamenteve -->
-    <section class="services">
-        <h2>Të gjitha Departamentet Tona</h2>
-        <div class="service-cards">
-            
-            <div class="card">
-                <h3>Alergologji</h3>
-                <p>Diagnostifikim dhe trajtim i saktë për të gjitha llojet e alergjive.</p>
-            </div>
-
-            <div class="card">
-                <h3>Anestesiologji</h3>
-                <p>Kujdes i specializuar mjekësor gjatë ndërhyrjeve kirurgjikale.</p>
-            </div>
-
-            <div class="card">
-                <h3>Dermatologji</h3>
-                <p>Trajtim i avancuar për shëndetin e lëkurës, flokëve dhe thonjve.</p>
-            </div>
-
-            <div class="card">
-                <h3>Endokrinologji</h3>
-                <p>Trajtim profesional për çrregullimet hormonale dhe metabolizmin.</p>
-            </div>
-
-            <div class="card">
-                <h3>Gastroenterologji</h3>
-                <p>Ekzaminim dhe trajtim i sëmundjeve të sistemit tretës dhe mëlçisë.</p>
-            </div>
-
-            <div class="card">
-                <h3>Gjinekologji</h3>
-                <p>Kujdes i plotë për shëndetin e gruas dhe ndjekje e shtatzënisë.</p>
-            </div>
-
-            <div class="card">
-                <h3>Hematologji</h3>
-                <p>Diagnostifikim i çrregullimeve të gjakut dhe kujdes i dedikuar.</p>
-            </div>
-
-            <div class="card">
-                <h3>Kardiologji</h3>
-                <p>Kujdes i avancuar për zemrën tuaj me specialistët më të mirë.</p>
-            </div>
-
-            <div class="card">
-                <h3>Kardiokirurgji</h3>
-                <p>Ndërhyrje kirurgjikale të zemrës me teknologjinë më moderne.</p>
-            </div>
-
-            <div class="card">
-                <h3>Kirurgji e Avancuar</h3>
-                <p>Operacione kirurgjikale të përgjithshme dhe speciale me standarde të larta.</p>
-            </div>
-
-            <div class="card">
-                <h3>Laborator</h3>
-                <p>Analiza të plota mjekësore me rezultate të shpejta dhe saktësi.</p>
-            </div>
-
-            <div class="card">
-                <h3>Nefrologji</h3>
-                <p>Kujdes mjekësor për shëndetin e veshkave dhe sëmundjet renale.</p>
-            </div>
-
-            <div class="card">
-                <h3>Qendra e Dializës</h3>
-                <p>Shërbim i specializuar dhe kushte komode për pacientët në dializë.</p>
-            </div>
-
-            <div class="card">
-                <h3>Neurologji</h3>
-                <p>Diagnostifikim dhe trajtim i saktë për sistemin nervor dhe trurin.</p>
-            </div>
-
-            <div class="card">
-                <h3>Neurokirurgji</h3>
-                <p>Kirurgji e avancuar e trurit, shtyllës kurrizore dhe nervave.</p>
-            </div>
-
-            <div class="card">
-                <h3>Onkologji</h3>
-                <p>Mbështetje e plotë dhe trajtim i specializuar për pacientët onkologjikë.</p>
-            </div>
-
-            <div class="card">
-                <h3>Ortopedi</h3>
-                <p>Trajtimi i lëndimeve dhe sëmundjeve të eshtrave dhe muskujve.</p>
-            </div>
-
-            <div class="card">
-                <h3>Pediatri</h3>
-                <p>Kujdes i posaçëm dhe dashuri për shëndetin e fëmijëve tuaj.</p>
-            </div>
-
-            <div class="card">
-                <h3>Pneumologji</h3>
-                <p>Diagnostifikim dhe trajtim i sëmundjeve të mushkërive.</p>
-            </div>
-
-            <div class="card">
-                <h3>Reumatologji</h3>
-                <p>Kujdes mjekësor për artritin dhe sëmundjet autoimune.</p>
-            </div>
-
-            <div class="card">
-                <h3>Urgjencë 24h</h3>
-                <p>Gati për të ofruar ndihmë mjekësore emergjente në çdo moment.</p>
-            </div>
-
-            <div class="card">
-                <h3>Urologji</h3>
-                <p>Trajtim i specializuar për sistemin urinar dhe shëndetin mashkullor.</p>
-            </div>
-
+    <main>
+      <section class="page-hero">
+        <div>
+          <h1>12 <span class="accent">departamente</span> nën një çati</h1>
+          <p class="lead">Shikoni shërbimet, katin dhe orarin e secilit departament, pastaj caktoni termin drejtpërdrejt nga karta.</p>
         </div>
-    </section>
+        <div class="icon-tiles">
+          <span class="icon-tile"><img src="assets/icons/cardiology.png" alt=""></span>
+          <span class="icon-tile"><img src="assets/icons/neurology.png" alt=""></span>
+          <span class="icon-tile"><img src="assets/icons/pediatrics.png" alt=""></span>
+          <span class="icon-tile"><img src="assets/icons/orthopedics.png" alt=""></span>
+          <span class="icon-tile"><img src="assets/icons/dermatology.png" alt=""></span>
+          <span class="icon-tile"><img src="assets/icons/ophthalmology.png" alt=""></span>
+          <span class="icon-tile"><img src="assets/icons/gynecology.png" alt=""></span>
+          <span class="icon-tile"><img src="assets/icons/surgery.png" alt=""></span>
+          <span class="icon-tile"><img src="assets/icons/urology.png" alt=""></span>
+          <span class="icon-tile"><img src="assets/icons/gastroenterology.png" alt=""></span>
+          <span class="icon-tile"><img src="assets/icons/ent.png" alt=""></span>
+          <span class="icon-tile"><img src="assets/icons/endocrinology.png" alt=""></span>
+        </div>
+      </section>
 
-    <!-- Fundi i faqes -->
-    <footer>
-        <p>&copy; 2026 Spitali Amerikan. Të gjitha të drejtat e rezervuara.</p>
+      <!-- Kartat i krijon departments.js nga array departments -->
+      <section class="section">
+        <h2>Zgjidhni departamentin</h2>
+        <div class="card-grid" id="departmentList"></div>
+      </section>
+
+      <section class="section section-light">
+        <h2>Orari dhe disponueshmëria</h2>
+        <div class="table-box">
+          <table>
+            <thead>
+              <tr>
+                <th>Departamenti</th>
+                <th>Kati</th>
+                <th>Orari</th>
+                <th>Statusi</th>
+              </tr>
+            </thead>
+            <tbody id="scheduleRows"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <aside class="emergency">
+        <img src="assets/icons/emergency.png" alt="">
+        <div>
+          <h2>Urgjenca punon 24/7</h2>
+          <p>Për urgjencë nuk duhet termin. Hyrja është në katin përdhes, në anën e djathtë të ndërtesës.</p>
+          <p><strong>Kujdes:</strong> kjo është faqe studentore, jo faqja zyrtare e spitalit. Për urgjencë të vërtetë telefononi 194 ose 112.</p>
+        </div>
+      </aside>
+    </main>
+
+    <!-- Footer-i është i njëjtë në të 5 faqet -->
+    <footer class="site-footer">
+      <div class="footer-top">
+        <p class="footer-call">Kujdes i qartë dhe i organizuar, që nga termini i parë. Zgjidhni mjekun dhe orën që ju përshtatet.</p>
+        <a class="button button-primary" href="contact.html">
+          Cakto termin
+          <span class="button-icon"><img src="assets/icons/arrow-right.png" alt=""></span>
+        </a>
+      </div>
+
+      <div class="footer-columns">
+        <div>
+          <img class="footer-logo" src="assets/icons/logo-white.png" alt="Spitali Amerikan">
+          <p>Dymbëdhjetë departamente nën një çati, në qendër të Prishtinës.</p>
+        </div>
+        <nav class="footer-links" aria-label="Lidhjet në fund të faqes">
+          <h2>Faqet</h2>
+          <a href="index.html">Kryefaqja</a>
+          <a href="departments.html">Departamentet</a>
+          <a href="staff.html">Stafi</a>
+          <a href="about.html">Rreth nesh</a>
+          <a href="contact.html">Terminet</a>
+        </nav>
+        <div>
+          <h2>Kontakti</h2>
+          <p>Rruga e Spitalit 10, Prishtinë</p>
+          <p>+383 38 000 000</p>
+          <p>info@amerikan.example</p>
+          <p>E hënë – e premte, 08:00–18:00</p>
+          <p>Urgjenca: 24/7</p>
+        </div>
+      </div>
+
+      <small>© 2026 Spitali Amerikan. Projekt studentor, nuk është faqja zyrtare e spitalit. Ikonat: <a href="https://icons8.com" target="_blank">Icons8</a>.</small>
     </footer>
-
+  </div>
 </body>
 </html>
