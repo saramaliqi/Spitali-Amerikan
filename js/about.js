@@ -1,28 +1,30 @@
-const questions = document.querySelectorAll(".faq-question");
+const faqList = document.getElementById("faqList");
 
-questions.forEach(function(question) {
-    const answer = question.nextElementSibling;
+function createFaqItem(faq) {
+  const item = document.createElement("article");
+  item.classList.add("faq-item");
 
-    answer.hidden = true;
-    question.setAttribute("aria-expanded", "false");
+  const question = document.createElement("button");
+  question.type = "button";
+  question.classList.add("faq-question");
+  question.appendChild(createTextElement("span", faq.question, ""));
 
-    question.addEventListener("click", function() {
-        answer.hidden = !answer.hidden;
-        question.setAttribute("aria-expanded", String(!answer.hidden));
-    });
-});
-const backToTop = document.getElementById("back-to-top");
+  // Ndërron vetëm shenja + ose –, pyetja mbetet e njëjtë.
+  const sign = createTextElement("span", "+", "faq-sign");
+  question.appendChild(sign);
 
-window.addEventListener("scroll", function() {
-    if (window.scrollY > 300) {
-        backToTop.style.display = "block";
-    } else {
-        backToTop.style.display = "none";
-    }
-});
-backToTop.addEventListener("click", function() {
-    window.scrollTo({
-        top: 0,
-        behavior: "smooth"
-    });
-});
+  const answer = createTextElement("p", faq.answer, "faq-answer");
+  connectToggle(question, answer, sign, "+", "–");
+
+  item.appendChild(question);
+  item.appendChild(answer);
+  return item;
+}
+
+function showFaqs() {
+  for (const faq of faqs) {
+    faqList.appendChild(createFaqItem(faq));
+  }
+}
+
+showFaqs();
