@@ -1,55 +1,273 @@
 <!DOCTYPE html>
 <html lang="sq">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Spitali Amerikan - Faqja Kryesore</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spitali Amerikan | Kryefaqja</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="styles/styles.css">
+  <script src="js/data.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/home.js" defer></script>
 </head>
 <body>
+  <div class="page">
+    <!-- Header-i është i njëjtë në të 5 faqet, ndryshon vetëm klasa "active" -->
+    <header class="site-header">
+      <a class="logo" href="index.html">
+        <img src="assets/icons/logo.png" alt="Spitali Amerikan, kthehu në kryefaqe">
+      </a>
 
-    <!-- Header / Menuja e Navigimit -->
-    <header>
-        <div class="logo">🏥 Spitali Amerikan</div>
-        <nav>
-            <a href="index.html">Kryefaqja</a>
-            <a href="departments.html">Departamentet</a>
-            <a href="#">Stafi</a>
-            <a href="#">Terminet</a>
-            <a href="#">Kontaktet</a>
-        </nav>
+      <nav class="main-nav" id="mainNav" aria-label="Navigimi kryesor">
+        <a class="active" href="index.html">Kryefaqja</a>
+        <a href="departments.html">Departamentet</a>
+        <a href="staff.html">Stafi</a>
+        <a href="about.html">Rreth nesh</a>
+        <a href="contact.html">Terminet</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="button button-primary header-contact" href="contact.html">
+          Na kontakto
+          <span class="button-icon"><img src="assets/icons/phone.png" alt=""></span>
+        </a>
+        <!-- Ky buton shihet vetëm deri në 1000px -->
+        <button class="menu-button" id="menuButton" type="button">
+          <img src="assets/icons/menu.png" alt="">
+          <span id="menuLabel">Menu</span>
+        </button>
+      </div>
     </header>
 
-    <!-- Seksioni Kryesor (Hero Section) -->
-    <section class="hero">
-        <h1>Mirë se erdhët në Spitalin Amerikan</h1>
-        <p>Kujdesi shëndetësor më i mirë për ju dhe familjen tuaj, 24/7.</p>
-        <a href="terminet.html" class="btn">Rezervo një Termin</a>
-    </section>
-
-    <!-- Përmbledhje e shkurtër në Kryefaqe -->
-    <section class="services">
-        <h2>Pse të zgjidhni Spitalin tonë?</h2>
-        <div class="service-cards">
-            <div class="card">
-                <h3>Staf Profesional</h3>
-                <p>Mjekë me përvojë dhe specialistë të fushave të ndryshme.</p>
-            </div>
-            <div class="card">
-                <h3>Teknologji Moderne</h3>
-                <p>Pajisjet më bashkëkohore për diagnostifikim dhe shërim të saktë.</p>
-            </div>
-            <div class="card">
-                <h3>Urgjencë 24/7</h3>
-                <p>Gati për t'ju gjendur pranë në çdo moment të nevojës.</p>
-            </div>
+    <main>
+      <!-- 1. Hero -->
+      <section class="hero">
+        <div class="hero-text">
+          <h1>Shëndeti juaj,<br><span class="accent">më afër</span> se kurrë</h1>
+          <p class="lead">Zgjidhni departamentin, mjekun dhe orën. Termini caktohet online për pak minuta.</p>
+          <div class="buttons">
+            <a class="button button-primary" href="contact.html">
+              Cakto termin
+              <span class="button-icon"><img src="assets/icons/arrow-right.png" alt=""></span>
+            </a>
+            <a class="button button-outline" href="about.html">Mëso më shumë</a>
+          </div>
+          <div class="hero-team">
+            <img src="assets/images/doctor-4.jpg" alt="">
+            <img src="assets/images/doctor-7.jpg" alt="">
+            <img src="assets/images/doctor-6.jpg" alt="">
+            <p>16 mjekë në 12 departamente</p>
+          </div>
         </div>
-    </section>
 
-    <!-- Fundi i faqes -->
-    <footer>
-        <p>&copy; 2026 Spitali Amerikan. Të gjitha të drejtat e rezervuara.</p>
+        <div class="hero-visual">
+          <span class="hero-circle"></span>
+          <img class="hero-photo" src="assets/images/hero-doctor.png" alt="Mjeke me mantel të bardhë dhe stetoskop">
+          <div class="hero-cards">
+            <div class="hero-card hero-card-online">
+              <img src="assets/icons/calendar.png" alt="">
+              <p>Terminet online 24/7</p>
+            </div>
+            <div class="hero-card hero-card-doctor">
+              <div class="hero-card-top">
+                <img src="assets/images/doctor-1.jpg" alt="Dr. Arta Berisha">
+                <div>
+                  <h2>Dr. Arta Berisha</h2>
+                  <p>Kardiologji, 09:00 – 16:30</p>
+                </div>
+              </div>
+              <div class="hero-card-bottom">
+                <span class="dark-label">Hën – Pre</span>
+                <a class="button button-primary button-small" id="heroDoctorLink" href="contact.html">Cakto</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Statistikat: numrat i plotëson home.js nga data.js -->
+      <section class="section stats">
+        <h2>Kujdes i besueshëm në çdo hap të vizitës suaj</h2>
+        <div class="stat-list">
+          <div class="stat">
+            <strong id="departmentCount">12</strong>
+            <p>Departamente</p>
+          </div>
+          <div class="stat">
+            <strong id="doctorCount">16</strong>
+            <p>Mjekë</p>
+          </div>
+          <div class="stat">
+            <strong>24/7</strong>
+            <p>Termine online</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Kujdes profesional -->
+      <section class="section care">
+        <div>
+          <h2>Kujdes profesional,<br>pranë jush</h2>
+          <p class="section-text">Mjekët tanë marrin kohë për çdo pacient. E dini paraprakisht se kush ju pret, në cilin kat dhe në cilën orë, prandaj vizita kalon pa pritje të gjata.</p>
+          <div class="buttons">
+            <a class="button button-primary" href="contact.html">Cakto termin</a>
+            <a class="button button-grey" href="departments.html">Shiko departamentet</a>
+          </div>
+        </div>
+        <div class="care-photos">
+          <img class="photo-short" src="assets/images/care-1.jpg" alt="Mjeku duke biseduar me një paciente">
+          <img class="photo-tall" src="assets/images/care-2.jpg" alt="Mjeku me shënime pranë shtratit të pacientit">
+          <img class="photo-short" src="assets/images/care-3.jpg" alt="Pediatrja me një fëmijë dhe një arush">
+        </div>
+      </section>
+
+      <!-- 4. Rreth nesh, shkurt -->
+      <section class="about-short">
+        <img class="wide-photo" src="assets/images/corridor.jpg" alt="Dy mjekë në korridorin e spitalit">
+        <div>
+          <div class="tag-row">
+            <p class="tag"><span class="dot"></span>Rreth nesh</p>
+          </div>
+          <h2>Një spital ku orientoheni lehtë</h2>
+          <p class="section-text">Dymbëdhjetë departamente, një recepsion dhe një rrugë e qartë nga dera deri te ordinanca. Kështu e kemi menduar spitalin që nga dita e parë.</p>
+          <div class="buttons">
+            <a class="button button-primary" href="about.html">
+              Lexo për ne
+              <span class="button-icon"><img src="assets/icons/arrow-right.png" alt=""></span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Mjekët: kartat i krijon home.js -->
+      <section class="doctors-section">
+        <div class="section-heading">
+          <h2>Mjekët tanë</h2>
+          <a class="button button-outline" href="staff.html">Shiko stafin</a>
+        </div>
+        <div class="doctor-row" id="doctorRow"></div>
+      </section>
+
+      <!-- 6. Lajmet: 3 janë këtu, 3 të tjera vijnë nga data/news.json -->
+      <section class="section">
+        <div class="section-heading">
+          <h2>Këshilla dhe lajme</h2>
+          <button class="button button-primary" id="moreNewsButton" type="button">Shfaq më shumë</button>
+        </div>
+        <p class="form-message" id="newsMessage"></p>
+        <div class="card-grid" id="newsList">
+          <article class="news-card">
+            <img class="news-photo" src="assets/images/news-2.jpg" alt="Mjeke duke biseduar me një pacient në ordinancë">
+            <div class="news-body">
+              <h3>Si të përgatiteni për vizitën</h3>
+              <p>Shkruajini pyetjet në një letër para se të vini, që të mos harroni asgjë.</p>
+              <p class="more-text" id="newsText1">Vini 10 minuta më herët dhe vishni rroba të rehatshme. Nëse keni nevojë për shoqërim, merrni me vete një familjar.</p>
+              <button class="button button-outline button-small" id="newsButton1" type="button">Lexo më shumë</button>
+            </div>
+          </article>
+          <article class="news-card">
+            <img class="news-photo" src="assets/images/news-3.jpg" alt="Recepsioni i spitalit me punonjësen te kompjuteri">
+            <div class="news-body">
+              <h3>Çka të merrni me vete</h3>
+              <p>Një dosje e vogël me dokumente ia lehtëson punën mjekut dhe juve.</p>
+              <p class="more-text" id="newsText2">Merrni dokumentin e identifikimit, raportet e mëparshme dhe listën e barnave që i përdorni.</p>
+              <button class="button button-outline button-small" id="newsButton2" type="button">Lexo më shumë</button>
+            </div>
+          </article>
+          <article class="news-card">
+            <img class="news-photo" src="assets/images/news-1.jpg" alt="Tre mjekë të spitalit njëri pranë tjetrit">
+            <div class="news-body">
+              <h3>Kush kujdeset për ju gjatë vizitës</h3>
+              <p>Çdo departament ka mjekët e vet, prandaj e dini kush ju pret.</p>
+              <p class="more-text" id="newsText3">Emrin e mjekut e zgjidhni vetë kur e caktoni terminin. Përvojën dhe ditët e punës i gjeni te faqja Stafi.</p>
+              <button class="button button-outline button-small" id="newsButton3" type="button">Lexo më shumë</button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 7. Cakto termin: zgjedhja vazhdon te contact.html -->
+      <section class="booking">
+        <div class="booking-info">
+          <h2>Cakto termin</h2>
+          <p>Zgjidhni departamentin dhe mjekun këtu, kurse datën dhe orën te faqja tjetër.</p>
+          <p class="icon-line"><img src="assets/icons/clock-white.png" alt="">E hënë – e premte, 08:00–18:00</p>
+          <p class="icon-line"><img src="assets/icons/phone-white.png" alt="">+383 38 000 000</p>
+        </div>
+        <!-- Të njëjtat klasa si forma te contact.html, që fushat të duken njësoj -->
+        <div class="form-card">
+          <div class="form-grid">
+            <div class="field">
+              <label for="homeDepartment">Departamenti</label>
+              <select id="homeDepartment"></select>
+            </div>
+            <div class="field">
+              <label for="homeDoctor">Mjeku</label>
+              <select id="homeDoctor"></select>
+            </div>
+          </div>
+          <div class="buttons">
+            <a class="button button-primary" id="homeContinue" href="contact.html">
+              Vazhdo te termini
+              <span class="button-icon"><img src="assets/icons/arrow-right.png" alt=""></span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. Vlerësimet: home.js i shfaq nga tri -->
+      <section class="section">
+        <div class="section-heading">
+          <h2>Çka thonë pacientët</h2>
+          <div class="review-buttons">
+            <button class="round-button" id="previousReviews" type="button" aria-label="Vlerësimet e mëparshme">
+              <img src="assets/icons/arrow-left.png" alt="">
+            </button>
+            <button class="round-button" id="nextReviews" type="button" aria-label="Vlerësimet tjera">
+              <img src="assets/icons/arrow-right.png" alt="">
+            </button>
+          </div>
+        </div>
+        <div class="review-grid" id="reviewList"></div>
+        <small>Vlerësime ilustruese për projektin.</small>
+      </section>
+    </main>
+
+    <!-- Footer-i është i njëjtë në të 5 faqet -->
+    <footer class="site-footer">
+      <div class="footer-top">
+        <p class="footer-call">Kujdes i qartë dhe i organizuar, që nga termini i parë. Zgjidhni mjekun dhe orën që ju përshtatet.</p>
+        <a class="button button-primary" href="contact.html">
+          Cakto termin
+          <span class="button-icon"><img src="assets/icons/arrow-right.png" alt=""></span>
+        </a>
+      </div>
+
+      <div class="footer-columns">
+        <div>
+          <img class="footer-logo" src="assets/icons/logo-white.png" alt="Spitali Amerikan">
+          <p>Dymbëdhjetë departamente nën një çati, në qendër të Prishtinës.</p>
+        </div>
+        <nav class="footer-links" aria-label="Lidhjet në fund të faqes">
+          <h2>Faqet</h2>
+          <a href="index.html">Kryefaqja</a>
+          <a href="departments.html">Departamentet</a>
+          <a href="staff.html">Stafi</a>
+          <a href="about.html">Rreth nesh</a>
+          <a href="contact.html">Terminet</a>
+        </nav>
+        <div>
+          <h2>Kontakti</h2>
+          <p>Rruga e Spitalit 10, Prishtinë</p>
+          <p>+383 38 000 000</p>
+          <p>info@amerikan.example</p>
+          <p>E hënë – e premte, 08:00–18:00</p>
+          <p>Urgjenca: 24/7</p>
+        </div>
+      </div>
+
+      <small>© 2026 Spitali Amerikan. Projekt studentor, nuk është faqja zyrtare e spitalit. Ikonat: <a href="https://icons8.com" target="_blank">Icons8</a>.</small>
     </footer>
-
+  </div>
 </body>
 </html>
