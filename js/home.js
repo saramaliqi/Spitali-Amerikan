@@ -146,9 +146,9 @@ function createStars(rating) {
 
   for (let i = 1; i <= 5; i++) {
     if (i <= rating) {
-      stars.appendChild(createImage("assets/icons/star-full.png", ""));
+      stars.appendChild(createImage("images/ikonat/star-full.png", ""));
     } else {
-      stars.appendChild(createImage("assets/icons/star-empty.png", ""));
+      stars.appendChild(createImage("images/ikonat/star-empty.png", ""));
     }
   }
 

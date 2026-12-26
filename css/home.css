@@ -1,0 +1,343 @@
+.site-footer {
+  padding: 56px;
+  background-color: #141414;
+  border-radius: 0 0 24px 24px;
+  color: #c4ccd2;
+  font-size: 15px;
+}
+
+.site-footer small a {
+  color: #ffffff;
+}
+
+.footer-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding-bottom: 40px;
+  border-bottom: 1px solid #3a3f44;
+}
+
+.footer-call {
+  max-width: 620px;
+  color: #ffffff;
+  font-size: 22px;
+  font-weight: 500;
+}
+
+.footer-columns {
+  display: grid;
+  grid-template-columns: 2fr 1fr 2fr;
+  gap: 40px;
+  padding: 40px 0;
+}
+
+.footer-columns h2 {
+  margin-bottom: 12px;
+  color: #ffffff;
+  font-size: 17px;
+}
+
+.footer-logo {
+  width: 195px;
+  margin-bottom: 16px;
+}
+
+.footer-links a {
+  display: block;
+  padding: 4px 0;
+  color: #c4ccd2;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+@media (max-width: 1200px) {
+  .hero-card-doctor {
+    right: 160px;
+  }
+
+  .hero-circle {
+    right: 30px;
+    width: 400px;
+    height: 400px;
+  }
+
+  .booking {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Tablet i madh: menuja fshihet pas butonit */
+@media (max-width: 1000px) {
+  body {
+    padding: 16px;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-text {
+    padding: 40px 32px 0;
+  }
+
+  .hero-team {
+    margin-top: 32px;
+  }
+
+  .hero-visual {
+    display: block;
+    padding: 0 24px 24px;
+  }
+
+  .hero-photo {
+    max-width: 360px;
+    height: 400px;
+    display: block;
+    margin: 0 auto;
+  }
+
+  .hero-circle {
+    right: 60px;
+    bottom: 40px;
+  }
+
+  .hero-cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .hero-card {
+    position: relative;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+  }
+
+  .menu-button {
+    display: flex;
+  }
+
+  .main-nav {
+    display: none;
+    position: absolute;
+    top: 80px;
+    right: 0;
+    width: 100%;
+    padding: 12px;
+    background-color: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 12px 24px rgba(21, 44, 53, 0.16);
+  }
+
+  .menu-open {
+    display: block;
+  }
+
+  .main-nav a {
+    display: block;
+    padding: 14px 16px;
+  }
+
+  h1 {
+    font-size: 40px;
+  }
+
+  h2 {
+    font-size: 30px;
+  }
+
+  .section {
+    padding: 56px 32px;
+  }
+
+  .care {
+    padding-top: 16px;
+  }
+
+  .about-short {
+    gap: 32px;
+    padding: 48px 32px;
+  }
+
+  .doctors-section .section-heading {
+    padding: 0 32px;
+  }
+
+  .doctor-row {
+    padding: 12px 32px 24px;
+  }
+
+  .booking {
+    margin: 0 32px 32px;
+  }
+
+  .site-footer {
+    padding: 48px 32px;
+  }
+}
+
+/* Tablet: 2 kolona */
+@media (max-width: 800px) {
+  .stats,
+  .care,
+  .about-short {
+    grid-template-columns: 1fr;
+  }
+
+  .stats h2 {
+    font-size: 24px;
+  }
+
+  .card-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .review-grid,
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-columns {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Telefon: 1 kolonë */
+@media (max-width: 520px) {
+  body {
+    padding: 0;
+  }
+
+  .page,
+  .site-header {
+    border-radius: 0;
+  }
+
+  .site-header {
+    padding: 12px 16px;
+  }
+
+  .logo img {
+    width: 173px;
+  }
+
+  .header-contact {
+    display: none;
+  }
+
+  .main-nav {
+    top: 72px;
+  }
+
+  h1 {
+    font-size: 32px;
+  }
+
+  h2 {
+    font-size: 26px;
+  }
+
+  .lead {
+    font-size: 17px;
+  }
+
+  .hero {
+    margin: 0 8px;
+  }
+
+  .hero-text {
+    padding: 32px 20px 0;
+  }
+
+  .hero-visual {
+    padding: 0 16px 16px;
+  }
+
+  .hero-photo {
+    max-width: 300px;
+    height: 330px;
+  }
+
+  .hero-circle {
+    right: 20px;
+    width: 300px;
+    height: 300px;
+  }
+
+  .hero-cards,
+  .card-grid,
+  .footer-columns {
+    grid-template-columns: 1fr;
+  }
+
+  .section,
+  .about-short {
+    padding: 44px 20px;
+  }
+
+  .stat-list {
+    grid-template-columns: auto 1fr 1fr;
+    gap: 8px;
+  }
+
+  .stat strong {
+    font-size: 32px;
+  }
+
+  .stat p {
+    font-size: 13px;
+  }
+
+  .photo-short {
+    height: 150px;
+  }
+
+  .photo-tall {
+    height: 260px;
+  }
+
+  .wide-photo {
+    height: 240px;
+  }
+
+  .doctors-section {
+    padding: 44px 0 16px;
+  }
+
+  .doctors-section .section-heading {
+    padding: 0 20px;
+  }
+
+  .doctor-row {
+    padding: 12px 20px 24px;
+  }
+
+  .booking {
+    margin: 0 20px;
+  }
+
+  .booking-info {
+    padding: 28px 20px;
+  }
+
+  .booking .form-card {
+    padding: 20px 16px;
+  }
+
+  .site-footer {
+    padding: 40px 20px;
+    border-radius: 0;
+  }
+
+  .footer-call {
+    font-size: 19px;
+  }
+}
