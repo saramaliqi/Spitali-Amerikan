@@ -1,1 +1,211 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spitali Amerikan | Terminet dhe kontakti</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="styles/styles.css">
+  <script src="js/data.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/contact.js" defer></script>
+</head>
+<body>
+  <div class="page">
+    <!-- Header-i është i njëjtë në të 5 faqet, ndryshon vetëm klasa "active" -->
+    <header class="site-header">
+      <a class="logo" href="index.html">
+        <img src="assets/icons/logo.png" alt="Spitali Amerikan, kthehu në kryefaqe">
+      </a>
 
+      <nav class="main-nav" id="mainNav" aria-label="Navigimi kryesor">
+        <a href="index.html">Kryefaqja</a>
+        <a href="departments.html">Departamentet</a>
+        <a href="staff.html">Stafi</a>
+        <a href="about.html">Rreth nesh</a>
+        <a class="active" href="contact.html">Terminet</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="button button-primary header-contact" href="contact.html">
+          Na kontakto
+          <span class="button-icon"><img src="assets/icons/phone.png" alt=""></span>
+        </a>
+        <!-- Ky buton shihet vetëm deri në 1000px -->
+        <button class="menu-button" id="menuButton" type="button">
+          <img src="assets/icons/menu.png" alt="">
+          <span id="menuLabel">Menu</span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div>
+          <h1>Caktoni <span class="accent">terminin</span> tuaj</h1>
+          <p class="lead">Plotësoni formën, ruajeni terminin dhe shikojeni më poshtë, te lista e termineve tuaja.</p>
+        </div>
+        <img class="wide-photo" src="assets/images/news-4.jpg" alt="Kalendar dhe telefon me një termin të konfirmuar">
+      </section>
+
+      <!-- Forma e terminit -->
+      <section class="section">
+        <h2>Cakto termin</h2>
+        <form class="form-card" id="appointmentForm">
+          <div class="form-grid">
+            <div class="field">
+              <label for="patientName">Emri dhe mbiemri</label>
+              <input type="text" id="patientName" placeholder="Shkruaj emrin dhe mbiemrin" minlength="3" maxlength="60" required>
+            </div>
+            <div class="field">
+              <label for="patientPhone">Telefoni</label>
+              <input type="tel" id="patientPhone" placeholder="Shkruaj numrin e telefonit" minlength="9" maxlength="15" required>
+              <small>Vetëm numra, pa hapësira.</small>
+            </div>
+            <div class="field">
+              <label for="patientEmail">Email-i</label>
+              <input type="email" id="patientEmail" placeholder="Shkruaj email-in" maxlength="80" required>
+            </div>
+            <div class="field">
+              <label for="appointmentDepartment">Departamenti</label>
+              <select id="appointmentDepartment" required></select>
+            </div>
+            <div class="field">
+              <label for="appointmentDoctor">Mjeku</label>
+              <select id="appointmentDoctor" required></select>
+            </div>
+            <div class="field">
+              <label for="appointmentDate">Data</label>
+              <input type="date" id="appointmentDate" min="2026-12-24" max="2027-12-31" required>
+              <small>Zgjidh një ditë pune. Terminet mbahen e hënë – e premte.</small>
+            </div>
+            <div class="field">
+              <label for="appointmentTime">Ora</label>
+              <select id="appointmentTime" required></select>
+            </div>
+            <div class="field">
+              <label for="patientNote">Shënim (jo i detyrueshëm)</label>
+              <textarea id="patientNote" rows="3" maxlength="300" placeholder="Shkruaj shënimin"></textarea>
+            </div>
+          </div>
+
+          <div class="check-row">
+            <input type="checkbox" id="patientConsent" required>
+            <label for="patientConsent">Pajtohem që mjeku, departamenti, data dhe ora të ruhen në këtë shfletues.</label>
+          </div>
+          <small>Demo: mos shkruani të dhëna reale shëndetësore.</small>
+
+          <div class="buttons">
+            <button class="button button-primary" type="submit">
+              Ruaj terminin
+              <span class="button-icon"><img src="assets/icons/arrow-right.png" alt=""></span>
+            </button>
+          </div>
+          <p class="form-message" id="appointmentMessage"></p>
+        </form>
+      </section>
+
+      <!-- Terminet e ruajtura: rreshtat i krijon contact.js -->
+      <section class="section section-light">
+        <h2>Terminet e mia</h2>
+        <p class="empty-message" id="emptyAppointments">Nuk keni asnjë termin të caktuar.</p>
+        <div class="table-box" id="appointmentTable">
+          <table>
+            <thead>
+              <tr>
+                <th>Mjeku</th>
+                <th>Departamenti</th>
+                <th>Data</th>
+                <th>Ora</th>
+                <th>Veprimi</th>
+              </tr>
+            </thead>
+            <tbody id="appointmentRows"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Mesazhi dhe informatat -->
+      <section class="section contact-columns">
+        <div>
+          <h2>Na shkruani një mesazh</h2>
+          <form class="form-card" id="messageForm">
+            <div class="form-grid">
+              <div class="field">
+                <label for="messageName">Emri</label>
+                <input type="text" id="messageName" placeholder="Shkruaj emrin" maxlength="60" required>
+              </div>
+              <div class="field">
+                <label for="messageEmail">Email-i</label>
+                <input type="email" id="messageEmail" placeholder="Shkruaj email-in" maxlength="80" required>
+              </div>
+            </div>
+            <div class="field">
+              <label for="messageSubject">Tema</label>
+              <input type="text" id="messageSubject" placeholder="Shkruaj temën" maxlength="100" required>
+            </div>
+            <div class="field">
+              <label for="messageText">Mesazhi</label>
+              <textarea id="messageText" rows="5" minlength="10" maxlength="500" placeholder="Shkruaj mesazhin" required></textarea>
+              <small>Së paku 10 karaktere.</small>
+            </div>
+            <small>Demo: mesazhi ruhet vetëm në këtë shfletues dhe nuk i dërgohet askujt.</small>
+            <div class="buttons">
+              <button class="button button-primary" type="submit">Dërgo mesazhin</button>
+            </div>
+            <p class="form-message" id="messageStatus"></p>
+          </form>
+        </div>
+
+        <aside class="contact-info">
+          <h2>Informatat</h2>
+          <p class="icon-line"><img src="assets/icons/location-white.png" alt="">Rruga e Spitalit 10, Prishtinë</p>
+          <p class="icon-line"><img src="assets/icons/phone-white.png" alt="">+383 38 000 000</p>
+          <p class="icon-line"><img src="assets/icons/mail-white.png" alt="">info@amerikan.example</p>
+          <p class="icon-line"><img src="assets/icons/clock-white.png" alt="">E hënë – e premte, 08:00–18:00</p>
+          <p class="icon-line"><img src="assets/icons/calendar-white.png" alt="">Urgjenca: 24/7</p>
+          <div class="buttons">
+            <a class="button button-grey" href="https://www.openstreetmap.org/search?query=Prishtina" target="_blank">Hape në hartë</a>
+          </div>
+        </aside>
+      </section>
+    </main>
+
+    <!-- Footer-i është i njëjtë në të 5 faqet -->
+    <footer class="site-footer">
+      <div class="footer-top">
+        <p class="footer-call">Kujdes i qartë dhe i organizuar, që nga termini i parë. Zgjidhni mjekun dhe orën që ju përshtatet.</p>
+        <a class="button button-primary" href="contact.html">
+          Cakto termin
+          <span class="button-icon"><img src="assets/icons/arrow-right.png" alt=""></span>
+        </a>
+      </div>
+
+      <div class="footer-columns">
+        <div>
+          <img class="footer-logo" src="assets/icons/logo-white.png" alt="Spitali Amerikan">
+          <p>Dymbëdhjetë departamente nën një çati, në qendër të Prishtinës.</p>
+        </div>
+        <nav class="footer-links" aria-label="Lidhjet në fund të faqes">
+          <h2>Faqet</h2>
+          <a href="index.html">Kryefaqja</a>
+          <a href="departments.html">Departamentet</a>
+          <a href="staff.html">Stafi</a>
+          <a href="about.html">Rreth nesh</a>
+          <a href="contact.html">Terminet</a>
+        </nav>
+        <div>
+          <h2>Kontakti</h2>
+          <p>Rruga e Spitalit 10, Prishtinë</p>
+          <p>+383 38 000 000</p>
+          <p>info@amerikan.example</p>
+          <p>E hënë – e premte, 08:00–18:00</p>
+          <p>Urgjenca: 24/7</p>
+        </div>
+      </div>
+
+      <small>© 2026 Spitali Amerikan. Projekt studentor, nuk është faqja zyrtare e spitalit. Ikonat: <a href="https://icons8.com" target="_blank">Icons8</a>.</small>
+    </footer>
+  </div>
+</body>
+</html>
