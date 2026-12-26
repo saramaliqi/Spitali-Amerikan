@@ -245,7 +245,7 @@ textarea:focus-visible {
   .footer-call {
     font-size: 19px;
   }
-}
+
 /* ---------- 4. Hero ---------- */
 
 .hero {
@@ -1006,4 +1006,161 @@ h2 + .two-columns {
 
 .faq-answer {
   padding: 0 24px 20px;
+}
+/* ---------- 7. Tabelat ---------- */
+
+/* Në telefon lëviz vetëm tabela, jo e gjithë faqja */
+.table-box {
+  margin-top: 28px;
+  padding: 8px 20px;
+  background-color: #ffffff;
+  border-radius: 16px;
+  overflow: auto;
+}
+
+table {
+  width: 100%;
+}
+
+th,
+td {
+  padding: 14px 12px;
+  border-bottom: 1px solid #dfe5ec;
+  text-align: left;
+}
+
+th {
+  color: #152c35;
+  font-weight: 600;
+}
+
+.badge {
+  padding: 5px 12px;
+  border-radius: 14px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.badge-free {
+  background-color: #dff5e8;
+  color: #17603a;
+}
+
+.badge-few {
+  background-color: #fff0cc;
+  color: #7a4f00;
+}
+
+.empty-message {
+  margin-top: 28px;
+  padding: 24px;
+  background-color: #ffffff;
+  border-radius: 16px;
+}
+/* ---------- 8. Formularët ---------- */
+
+.form-card {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-top: 28px;
+  padding: 32px;
+  border: 1px solid #dfe5ec;
+  border-radius: 20px;
+}
+
+.form-card .buttons {
+  margin-top: 0;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px 24px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.field label {
+  color: #152c35;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  min-height: 48px;
+  padding: 12px 14px;
+  background-color: #f2f2f2;
+  border: 1px solid #c9d0d9;
+  border-radius: 12px;
+  color: #152c35;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  border-color: #1969f4;
+  background-color: #ffffff;
+}
+
+.check-row {
+  display: grid;
+  grid-template-columns: 24px 1fr;
+  align-items: center;
+  gap: 12px;
+  color: #152c35;
+  font-size: 15px;
+}
+
+.check-row input {
+  width: 22px;
+  height: 22px;
+}
+
+/* Mesazhi shihet vetëm kur JS ia shton klasën success ose error */
+.form-message {
+  display: none;
+  font-weight: 600;
+}
+
+.success,
+.error {
+  display: block;
+  padding: 14px 18px;
+  border-radius: 12px;
+}
+
+.success {
+  background-color: #dff5e8;
+  color: #17603a;
+}
+
+.error {
+  background-color: #fde4e2;
+  color: #9c2720;
+}
+
+.contact-columns {
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  align-items: flex-end;
+  gap: 40px;
+}
+
+.contact-info {
+  padding: 40px 32px;
+  background-color: #11789a;
+  border-radius: 20px;
+  color: #ffffff;
+}
+
+.contact-info h2 {
+  color: #ffffff;
 }
