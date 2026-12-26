@@ -1,117 +1,182 @@
 <!DOCTYPE html>
 <html lang="sq">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Informacione rreth Spitalit Amerikan, misionit, vizionit dhe vlerave tona.">
-    <title>Rreth Nesh - Spitali Amerikan</title>
-    <link rel="stylesheet" href="css/about.css">
+    <title>Spitali Amerikan | Rreth nesh</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;display=swap">
+    <link rel="stylesheet" href="styles/styles.css">
+    <script src="js/data.js" defer></script>
+    <script src="js/main.js" defer></script>
+    <script src="js/about.js" defer></script>
 </head>
-
 <body>
-    <header>
-        <div class="logo">🏥 Spitali Amerikan</div>
-        <nav>
-            <a href="index.html">Kryefaqja</a>
-            <a href="about.html" aria-current="page">Rreth Nesh</a>
-            <a href="departments.html">Departamentet</a>
-            <a href="doctors.html">Stafi</a>
-            <a href="contact.html">Terminet</a>
-            <a href="contact.html">Kontaktet</a>
+    <div class="page">
+        <!-- Header-i është i njëjtë në të 5 faqet, ndryshon vetëm klasa "active" -->
+        <header class="site-header">
+            <a class="logo" href="index.html">
+                <img src="assets/icons/logo.png" alt="Spitali Amerikan, kthehu në kryefaqe">
+            </a>
 
-        </nav>
-    </header>
+            <nav class="main-nav" id="mainNav" aria-label="Navigimi kryesor">
+                <a href="index.html">Kryefaqja</a>
+                <a href="departments.html">Departamentet</a>
+                <a href="staff.html">Stafi</a>
+                <a class="active" href="about.html">Rreth nesh</a>
+                <a href="contact.html">Terminet</a>
+            </nav>
 
-    <main>
-        <section class="about-hero">
-            <h1>Rreth Nesh</h1>
-            <p>Shëndeti juaj, përkushtimi ynë.</p>
-        </section>
-        <section class="about-intro">
-            <h2>Kush jemi ne?</h2>
-            <p>Spitali Amerikan ka në fokus kujdesin ndaj
-                pacientëve, ofrimin e shërbimeve shëndetësore
-                dhe përkushtimin ndaj cilësisë.</p>
-        </section>
-        <section class="mission-vision">
-            <h2>Misioni dhe vizioni ynë</h2>
-            <div class="mission">
-                <h3>Misioni ynë</h3>
-                <p>Të ofrojmë kujdes shëndetësor cilësor,
-                    profesional dhe të sigurt për pacientët.</p>
+            <div class="header-actions">
+                <a class="button button-primary header-contact" href="contact.html">
+                    Na kontakto
+                    <span class="button-icon">
+                        <img src="assets/icons/phone.png" alt="">
+                    </span>
+                </a>
 
-            </div>
-            <div class="vision">
-                <h3>Vizioni ynë</h3>
-                <p>
-                    Të avancojmë vazhdimisht shërbimet
-                    shëndetësore dhe të ndërtojmë besimin
-                    e pacientëve tanë.
-                </p>
-
-            </div>
-        </section>
-        <section class="about-values">
-            <h2>Vlerat tona</h2>
-            <ul>
-                <li>Profesionalizmi</li>
-                <li>Siguria e pacientëve</li>
-                <li>Përkushtimi</li>
-                <li>Respekti dhe empatia</li>
-                <li>Cilësia e shërbimeve</li>
-            </ul>
-        </section>
-        <section class="about-history">
-            <h2>Historiku ynë</h2>
-            <p>Spitali Amerikan në Kosovë është themeluar në vitin 2012.
-                Me kalimin e viteve, spitali ka zgjeruar shërbimet e tij
-                mjekësore. Sot ofron shërbime diagnostikuese, trajtime
-                dhe ndërhyrje kirurgjikale në fusha të ndryshme
-                të mjekësisë.
-            </p>
-           <img src="images/hospital.jpeg"
-     alt="Pamja e spitalit"
-     width="1917"
-     height="1229">
-
-        </section>
-        <section class="about-faq">
-            <h2>Pyetjet e shpeshta</h2>
-            <div class="faq-item">
-                <button type="button" class="faq-question">
-                    Si mund të rezervoj një termin?
+                <!-- Ky buton shihet vetëm deri në 1000px -->
+                <button class="menu-button" id="menuButton" type="button">
+                    <img src="assets/icons/menu.png" alt="">
+                    <span id="menuLabel">Menu</span>
                 </button>
-                <p class="faq-answer">
-                    Përmes formularit në faqen e kontaktit.
-                </p>
+            </div>
+        </header>
+
+        <main>
+            <section class="page-hero">
+                <div>
+                    <h1>Një spital i ndërtuar rreth <span class="accent">pacientit</span></h1>
+                    <p class="lead">Kush jemi, çka na udhëheq dhe si kalon një vizitë te ne, nga termini deri te mjeku.</p>
+                </div>
+                <img class="wide-photo" src="assets/images/about.jpg" alt="Ndërtesa e Spitalit Amerikan me një autoambulancë përpara">
+            </section>
+
+            <section class="section two-columns">
+                <div>
+                    <h2>Historia jonë</h2>
+                    <p class="section-text">Spitali Amerikan filloi si një ordinancë e vogël me dy mjekë dhe një ide të thjeshtë: pacienti duhet ta dijë saktë ku të shkojë dhe kur.</p>
+                    <p class="section-text">Me kohë u shtuan departamentet, por ideja mbeti e njëjtë. Sot kemi dymbëdhjetë departamente, gjashtëmbëdhjetë mjekë dhe termine që caktohen online.</p>
+                    <small>Tekst ilustrues për projektin.</small>
+                </div>
+                <img class="wide-photo" src="assets/images/news-1.jpg" alt="Tre mjekë të spitalit njëri pranë tjetrit">
+            </section>
+
+            <section class="section section-light">
+                <h2>Misioni dhe vizioni</h2>
+                <div class="two-columns">
+                    <article class="info-card">
+                        <img src="assets/icons/mission.png" alt="">
+                        <h3>Misioni</h3>
+                        <p>T'i ofrojmë çdo pacienti kujdes të sigurt, me informata të qarta para, gjatë dhe pas vizitës.</p>
+                    </article>
+
+                    <article class="info-card">
+                        <img src="assets/icons/vision.png" alt="">
+                        <h3>Vizioni</h3>
+                        <p>Një spital ku teknologjia e shkurton pritjen, që mjeku të ketë më shumë kohë për njeriun.</p>
+                    </article>
+                </div>
+            </section>
+
+            <section class="section">
+                <h2>Vlerat tona</h2>
+                <div class="card-grid">
+                    <article class="info-card">
+                        <img src="assets/icons/respect.png" alt="">
+                        <h3>Respekti</h3>
+                        <p>Dëgjojmë para se të flasim dhe e trajtojmë secilin njësoj.</p>
+                    </article>
+
+                    <article class="info-card">
+                        <img src="assets/icons/safety.png" alt="">
+                        <h3>Siguria</h3>
+                        <p>Çdo hap i vizitës kontrollohet, prej recepsionit e deri te mjeku.</p>
+                    </article>
+
+                    <article class="info-card">
+                        <img src="assets/icons/clarity.png" alt="">
+                        <h3>Qartësia</h3>
+                        <p>Flasim me fjalë të thjeshta, pa terma që e hutojnë pacientin.</p>
+                    </article>
+                </div>
+            </section>
+
+            <section class="section section-light">
+                <h2>Si funksionon</h2>
+                <ol class="steps">
+                    <li>
+                        <span class="step-number">1</span>
+                        <h3>Zgjidhni departamentin</h3>
+                        <p>Shikoni shërbimet dhe katin te faqja Departamentet.</p>
+                    </li>
+
+                    <li>
+                        <span class="step-number">2</span>
+                        <h3>Zgjidhni mjekun</h3>
+                        <p>Forma i shfaq vetëm mjekët e departamentit tuaj.</p>
+                    </li>
+
+                    <li>
+                        <span class="step-number">3</span>
+                        <h3>Caktoni orarin</h3>
+                        <p>Zgjidhni një ditë pune dhe një orë nga 09:00 deri në 16:30.</p>
+                    </li>
+
+                    <li>
+                        <span class="step-number">4</span>
+                        <h3>Ejani në vizitë</h3>
+                        <p>Paraqituni në recepsion 10 minuta para terminit.</p>
+                    </li>
+                </ol>
+            </section>
+
+            <!-- Pyetjet i krijon about.js nga array faqs -->
+            <section class="section">
+                <h2>Pyetjet e shpeshta</h2>
+                <div id="faqList"></div>
+            </section>
+        </main>
+
+        <!-- Footer-i është i njëjtë në të 5 faqet -->
+        <footer class="site-footer">
+            <div class="footer-top">
+                <p class="footer-call">Kujdes i qartë dhe i organizuar, që nga termini i parë. Zgjidhni mjekun dhe orën që ju përshtatet.</p>
+
+                <a class="button button-primary" href="contact.html">
+                    Cakto termin
+                    <span class="button-icon">
+                        <img src="assets/icons/arrow-right.png" alt="">
+                    </span>
+                </a>
             </div>
 
-            <div class="faq-item">
-                <button type="button" class="faq-question">
-                    Ku mund t'i shoh departamentet?
-                </button>
-                <p class="faq-answer">
-                    Në faqen Departamentet.
-                </p>
+            <div class="footer-columns">
+                <div>
+                    <img class="footer-logo" src="assets/icons/logo-white.png" alt="Spitali Amerikan">
+                    <p>Dymbëdhjetë departamente nën një çati, në qendër të Prishtinës.</p>
+                </div>
+
+                <nav class="footer-links" aria-label="Lidhjet në fund të faqes">
+                    <h2>Faqet</h2>
+                    <a href="index.html">Kryefaqja</a>
+                    <a href="departments.html">Departamentet</a>
+                    <a href="staff.html">Stafi</a>
+                    <a href="about.html">Rreth nesh</a>
+                    <a href="contact.html">Terminet</a>
+                </nav>
+
+                <div>
+                    <h2>Kontakti</h2>
+                    <p>Rruga e Spitalit 10, Prishtinë</p>
+                    <p>+383 38 000 000</p>
+                    <p>info@amerikan.example</p>
+                    <p>E hënë – e premte, 08:00–18:00</p>
+                    <p>Urgjenca: 24/7</p>
+                </div>
             </div>
 
-            <div class="faq-item">
-                <button type="button" class="faq-question">
-                    Ku mund të informohem për mjekët?
-                </button>
-                <p class="faq-answer">
-                    Në faqen Stafi.
-                </p>
-            </div>
-        </section>
-
-    </main>
-    <footer>
-        <p>&copy; 2026 Spitali Amerikan.Të gjitha të drejtat e rezervuara.</p>
-    </footer>
-    <button type="button" id="back-to-top" aria-label="Kthehu në krye">↑</button>
-    <script src="js/about.js"></script>
+            <small>© 2026 Spitali Amerikan. Projekt studentor, nuk është faqja zyrtare e spitalit. Ikonat: <a href="https://icons8.com" target="_blank">Icons8</a>.</small>
+        </footer>
+    </div>
 </body>
-
 </html>
