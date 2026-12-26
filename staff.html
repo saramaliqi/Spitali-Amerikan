@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spitali Amerikan | Stafi</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="styles/styles.css">
+  <script src="js/data.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/staff.js" defer></script>
+</head>
+<body>
+  <div class="page">
+    <!-- Header-i është i njëjtë në të 5 faqet, ndryshon vetëm klasa "active" -->
+    <header class="site-header">
+      <a class="logo" href="index.html">
+        <img src="assets/icons/logo.png" alt="Spitali Amerikan, kthehu në kryefaqe">
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Navigimi kryesor">
+        <a href="index.html">Kryefaqja</a>
+        <a href="departments.html">Departamentet</a>
+        <a class="active" href="staff.html">Stafi</a>
+        <a href="about.html">Rreth nesh</a>
+        <a href="contact.html">Terminet</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="button button-primary header-contact" href="contact.html">
+          Na kontakto
+          <span class="button-icon"><img src="assets/icons/phone.png" alt=""></span>
+        </a>
+        <button class="menu-button" id="menuButton" type="button">
+          <img src="assets/icons/menu.png" alt="">
+          <span id="menuLabel">Menu</span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div>
+          <h1>Njihuni me <span class="accent">mjekët</span> tanë</h1>
+          <p class="lead">Shikoni përvojën dhe ditët e punës, pastaj zgjidhni mjekun që ju përshtatet.</p>
+        </div>
+        <div class="photo-tiles">
+          <img src="assets/images/doctor-3.jpg" alt="">
+          <img src="assets/images/doctor-8.jpg" alt="">
+          <img src="assets/images/doctor-5.jpg" alt="">
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Stafi mjekësor</h2>
+        <div class="filter">
+          <div class="field">
+            <label for="staffDepartment">Filtro sipas departamentit</label>
+            <select id="staffDepartment"></select>
+          </div>
+          <p id="staffCount"></p>
+        </div>
+        <div class="staff-grid" id="staffList"></div>
+      </section>
+    </main>
+
+    <!-- Footer-i është i njëjtë në të 5 faqet -->
+    <footer class="site-footer">
+      <div class="footer-top">
+        <p class="footer-call">Kujdes i qartë dhe i organizuar, që nga termini i parë. Zgjidhni mjekun dhe orën që ju përshtatet.</p>
+        <a class="button button-primary" href="contact.html">
+          Cakto termin
+          <span class="button-icon"><img src="assets/icons/arrow-right.png" alt=""></span>
+        </a>
+      </div>
+
+      <div class="footer-columns">
+        <div>
+          <img class="footer-logo" src="assets/icons/logo-white.png" alt="Spitali Amerikan">
+          <p>Dymbëdhjetë departamente nën një çati, në qendër të Prishtinës.</p>
+        </div>
+        <nav class="footer-links" aria-label="Lidhjet në fund të faqes">
+          <h2>Faqet</h2>
+          <a href="index.html">Kryefaqja</a>
+          <a href="departments.html">Departamentet</a>
+          <a href="staff.html">Stafi</a>
+          <a href="about.html">Rreth nesh</a>
+          <a href="contact.html">Terminet</a>
+        </nav>
+        <div>
+          <h2>Kontakti</h2>
+          <p>Rruga e Spitalit 10, Prishtinë</p>
+          <p>+383 38 000 000</p>
+          <p>info@amerikan.example</p>
+          <p>E hënë – e premte, 08:00–18:00</p>
+          <p>Urgjenca: 24/7</p>
+        </div>
+      </div>
+
+      <small>© 2026 Spitali Amerikan. Projekt studentor, nuk është faqja zyrtare e spitalit. Ikonat: <a href="https://icons8.com" target="_blank">Icons8</a>.</small>
+    </footer>
+  </div>
+</body>
+</html>
