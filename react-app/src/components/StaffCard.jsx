@@ -1,29 +1,28 @@
+import { Badge, Button, Card } from "react-bootstrap";
+
 function StaffCard({ doctor, siteUrl }) {
-  // Të njëjtët çelësa si te js/main.js, që contact.html ta gjejë zgjedhjen.
+  // Ruhet zgjedhja, qe contact.html ta plotesoje vete formen.
   function saveSelection() {
     localStorage.setItem("selectedDepartment", doctor.department);
     localStorage.setItem("selectedDoctor", doctor.name);
   }
 
   return (
-    <article className="staff-card">
-      <img className="staff-photo" src={siteUrl + doctor.photo} alt={doctor.name} />
-      <div className="staff-body">
-        <h3>{doctor.name}</h3>
-        <p className="staff-specialty">{doctor.specialty}</p>
-        <p>Përvoja: {doctor.experience} vjet</p>
-        <p>{doctor.days}</p>
-        <div className="buttons">
-          <a
-            className="button button-primary button-small"
-            href={siteUrl + "contact.html"}
-            onClick={saveSelection}
-          >
-            Cakto termin
-          </a>
-        </div>
-      </div>
-    </article>
+    <Card className="h-100 shadow-sm">
+      <Card.Img variant="top" src={siteUrl + doctor.photo} alt={doctor.name} />
+      <Card.Body>
+        <Card.Title>{doctor.name}</Card.Title>
+        <Badge bg="secondary">{doctor.specialty}</Badge>
+        <Card.Text className="my-3">
+          Përvoja: {doctor.experience} vjet
+          <br />
+          {doctor.days}
+        </Card.Text>
+        <Button href={siteUrl + "contact.html"} onClick={saveSelection}>
+          Cakto termin
+        </Button>
+      </Card.Body>
+    </Card>
   );
 }
 
