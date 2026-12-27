@@ -4,9 +4,8 @@ import Header from "./components/Header.jsx";
 import StaffFilter from "./components/StaffFilter.jsx";
 import StaffList from "./components/StaffList.jsx";
 
-// Ku gjenden faqet HTML dhe fotot: "/" gjatë zhvillimit,
-// dy foldera më lart kur hapet versioni i ndërtuar te react-app/dist/.
-const siteUrl = import.meta.env.DEV ? "/" : "../../";
+// Folderi kryesor i faqes, ku janë fotot dhe faqet HTML.
+const siteUrl = "/";
 
 function App() {
   // "" do të thotë "Të gjitha departamentet".
