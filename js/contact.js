@@ -31,7 +31,7 @@ const appointmentDepartment = document.getElementById("appointmentDepartment");
 const appointmentDoctor = document.getElementById("appointmentDoctor");
 const appointmentDate = document.getElementById("appointmentDate");
 const appointmentTime = document.getElementById("appointmentTime");
-const appointmentMessage = document.getElementById("appoinmentMessage");
+const appointmentMessage = document.getElementById("appointmentMessage");
 
 // ---------- Telefoni: vetëm numra ----------
 
