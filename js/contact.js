@@ -99,6 +99,10 @@ function findTakenAppointment(list, doctorName, date, time) {
 fillDepartmentSelect(appointmentDepartment, "Zgjidh departamentin");
 fillDoctorSelect(appointmentDoctor, "");
 fillTimes();
+
+// Data me e hershme qe mund te zgjidhet eshte sot.
+const today = new Date();
+appointmentDate.min = today.toISOString().split("T")[0];
 useSavedSelection();
 
 appointmentDepartment.addEventListener("change", function () {
@@ -122,7 +126,13 @@ appointmentForm.addEventListener("submit", function (event) {
     showMessage(appointmentMessage, "Zgjidhni mjekun, datën dhe orën.", "error");
     return;
   }
+  // getDay kthen 0 per te dielen dhe 6 per te shtunen.
+  const weekDay = new Date(appointmentDate.value).getDay();
 
+  if (weekDay === 0 || weekDay === 6) {
+    showMessage(appointmentMessage, "Terminet mbahen vetëm nga e hëna deri të premten.", "error");
+    return;
+  }
   const appointments = getSavedList("appointments");
   const taken = findTakenAppointment(appointments, appointmentDoctor.value, appointmentDate.value, appointmentTime.value);
 
@@ -144,6 +154,19 @@ appointmentForm.addEventListener("submit", function (event) {
 
   showMessage(appointmentMessage, "Termini u ruajt: " + appointment.doctor + ", " + appointment.date + " në orën " + appointment.time + ".", "success");
 
+    // Mesazhi i suksesit fshihet pas 5 sekondave.
+  setTimeout(function () {
+    appointmentMessage.classList.remove("success");
+  }, 5000);
+
+    showMessage(appointmentMessage, "Termini u ruajt: " + ...
+
+  // Mesazhi i suksesit fshihet pas 5 sekondave.
+  setTimeout(function () {
+    appointmentMessage.classList.remove("success");
+  }, 5000);
+
+  appointmentForm.reset();
   appointmentForm.reset();
   fillDoctorSelect(appointmentDoctor, "");
   showAppointments();
