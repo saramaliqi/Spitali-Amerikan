@@ -1164,3 +1164,95 @@ th {
 .contact-info h2 {
   color: #ffffff;
 }
+/* ---------- 9. Footer ---------- */
+.site-footer {
+  padding: 56px;
+  background-color: #141414;
+  border-radius: 0 0 24px 24px;
+  color: #c4ccd2;
+  font-size: 15px;
+}
+
+.site-footer small a {
+  color: #ffffff;
+}
+
+.footer-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding-bottom: 40px;
+  border-bottom: 1px solid #3a3f44;
+}
+
+.footer-call {
+  max-width: 620px;
+  color: #ffffff;
+  font-size: 22px;
+  font-weight: 500;
+}
+
+.footer-columns {
+  display: grid;
+  grid-template-columns: 2fr 1fr 2fr;
+  gap: 40px;
+  padding: 40px 0;
+}
+
+.footer-columns h2 {
+  margin-bottom: 12px;
+  color: #ffffff;
+  font-size: 17px;
+}
+
+.footer-logo {
+  width: 195px;
+  margin-bottom: 16px;
+}
+
+.footer-links a {
+  display: block;
+  padding: 4px 0;
+  color: #c4ccd2;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+/* ---------- 10. Animacioni ---------- */
+
+@keyframes slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Për përdoruesit që në sistem kanë zgjedhur më pak lëvizje */
+@media (prefers-reduced-motion: reduce) {
+  .hero-text,
+  .hero-visual {
+    animation: none;
+  }
+
+  .button,
+  .main-nav a,
+  .round-button,
+  .news-card,
+  .department-card,
+  .staff-card,
+  .info-card,
+  .doctor-card {
+    transition: none;
+  }
+}
