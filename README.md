@@ -30,7 +30,7 @@ Ne VS Code, kliko me te djathten mbi `index.html` dhe zgjidh **Open with Live Se
 
 ## Çka kemi punuar me React JS?
 
-Te stafi e kemi ndare punen ne komponente. `StaffFilter` merret me zgjedhjen e departamentit, `StaffList` shfaq listen e mjekeve dhe `StaffCard` paraqet te dhenat e nje mjeku. Per shembull, nese duam ta vendosim specializimin mbi emrin e mjekut, mjafton ta bejme kete ndryshim nje here te `StaffCard.jsx`. Ndryshimi shihet ne te 16 kartelat.`StaffSearch` e kerkon mjekun sipas emrit. Per shembull, nese shkruan "arta", mbetet vetem Dr. Arta Berisha.
+Te stafi e kemi ndare punen ne komponente. `StaffFilter` merret me zgjedhjen e departamentit, `StaffList` shfaq listen e mjekeve dhe `StaffCard` paraqet te dhenat e nje mjeku. Per shembull, nese duam ta vendosim specializimin mbi emrin e mjekut, mjafton ta bejme kete ndryshim nje here te `StaffCard.jsx`. Ndryshimi shihet ne te 16 kartelat. `StaffSearch` e kerkon mjekun sipas emrit. Per shembull, nese shkruan "arta", mbetet vetem Dr. Arta Berisha.
 
 Per ta provuar ne kompjuter, duhet ta kesh Node.js te instaluar. Hape terminalin ne folderin kryesor te projektit dhe shkruaj:
 
@@ -43,6 +43,7 @@ npm run dev
 Hape linkun qe te del ne terminal dhe zgjidh **Kardiologji**. Nga 16 mjeke do te shfaqen vetem 2. Me `useState` e ruajme zgjedhjen e departamentit. Sa here e ndryshon zgjedhjen, lista dhe numri i mjekeve ndryshojne menjehere pa e rifreskuar faqen.
 
 Per ta hapur faqen nga linku i GitHub Pages mjafton shfletuesi. React-in e instalon kur do ta provosh kete pjese te kodit ne kompjuter.
+
 ## Kush ka punuar?
 
 - **Sara Maliqi**: faqja e departamenteve, bashkimi i projektit dhe pjesa React
@@ -50,10 +51,14 @@ Per ta hapur faqen nga linku i GitHub Pages mjafton shfletuesi. React-in e insta
 - **Arona Krasniqi**: faqja "Rreth nesh" dhe pyetjet e shpeshta
 - **Ylli Kelmendi**: faqja e stafit
 - **Rida**: faqja e termineve, lajmet dhe kerkimi sipas emrit ne React
-  ## Burimet
+
+## Burimet
 
 - Ikonat: [Icons8](https://icons8.com)
 - Fonti: [Montserrat, Google Fonts](https://fonts.google.com/specimen/Montserrat)
-- Fotot: - Fotot e stafit: faqja zyrtare e Spitalit Amerikan, te perdorura vetem per projekt studentor
+- Fotot e stafit: faqja zyrtare e Spitalit Amerikan, te perdorura vetem per projekt studentor
 - Fotot e tjera: [Unsplash](https://unsplash.com)
-- AI: Claude na ndihmoi te gjetja e gabimeve dhe te kodi i pjeses React
+- Librarite: [jQuery](https://jquery.com) dhe [React Bootstrap](https://react-bootstrap.netlify.app)
+- AI: Claude na ndihmoi te gjetja e gabimeve dhe te kodi
+
+Emrat dhe te dhenat e mjekeve jane te shpikura dhe nuk u perkasin personave ne foto.
