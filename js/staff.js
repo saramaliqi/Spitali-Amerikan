@@ -48,6 +48,19 @@ function showStaff(list) {
 }
 
 function filterStaff() {
-  // Vlera "" është opsioni "Të gjitha departamentet".
+  // Vlera "" eshte opsioni "Te gjitha departamentet".
   if (staffDepartment.value === "") {
     showStaff(doctors);
+    return;
+  }
+
+  const departmentDoctors = doctors.filter(function (doctor) {
+    return doctor.department === staffDepartment.value;
+  });
+
+  showStaff(departmentDoctors);
+}
+
+fillDepartmentSelect(staffDepartment, "Të gjitha departamentet");
+staffDepartment.addEventListener("change", filterStaff);
+showStaff(doctors);
