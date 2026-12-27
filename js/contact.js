@@ -159,14 +159,6 @@ appointmentForm.addEventListener("submit", function (event) {
     appointmentMessage.classList.remove("success");
   }, 5000);
 
-    showMessage(appointmentMessage, "Termini u ruajt: " + ...
-
-  // Mesazhi i suksesit fshihet pas 5 sekondave.
-  setTimeout(function () {
-    appointmentMessage.classList.remove("success");
-  }, 5000);
-
-  appointmentForm.reset();
   appointmentForm.reset();
   fillDoctorSelect(appointmentDoctor, "");
   showAppointments();
