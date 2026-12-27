@@ -3,21 +3,21 @@
     "title": "Si ta anuloni ose ta ndryshoni terminin",
     "text": "Nëse nuk mund të vini, anulojeni terminin sa më herët, që ora të lirohet për dikë tjetër.",
     "more": "Hapeni faqen Terminet, klikoni \"Anulo\" te termini i vjetër dhe pastaj caktoni një termin të ri në ditën që ju përshtatet.",
-    "image": "assets/images/news-4.jpg",
+    "image": "images/news-4.jpg",
     "alt": "Kalendar dhe telefon me një termin të konfirmuar"
   },
   {
     "title": "Dokumentet që duhen në recepsion",
     "text": "Me dokumentet gati, paraqitja në recepsion zgjat vetëm pak minuta.",
     "more": "Merrni me vete dokumentin e identifikimit, udhëzimin nëse e keni dhe raportet nga vizitat e mëparshme.",
-    "image": "assets/images/news-5.jpg",
-    "alt": "Raport mjekësor dhe kartelë identifikimi"
+    "image": "images/news-5.jpg",
+    "alt": "Mjek duke plotesuar nje formular"
   },
   {
     "title": "Vizita e parë e fëmijës në spital",
     "text": "Fëmijët ndihen më të qetë kur e dinë paraprakisht se çka do të ndodhë.",
     "more": "Tregojini fëmijës ku po shkoni, merrni një lodër të vogël me vete dhe vini 10 minuta më herët, që të mësohet me ambientin.",
-    "image": "assets/images/news-6.jpg",
+    "image": "images/news-6.jpg",
     "alt": "Mjeke me dy fëmijë"
   }
 ]
