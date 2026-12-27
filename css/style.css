@@ -1537,6 +1537,11 @@ th {
   .about-short {
     padding: 44px 20px;
   }
+  
+    .stat-list {
+    grid-template-columns: auto 1fr 1fr;
+    gap: 8px;
+  }
 
   .stat strong {
     font-size: 32px;
