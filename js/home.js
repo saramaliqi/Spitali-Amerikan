@@ -14,6 +14,19 @@ heroDoctorLink.addEventListener("click", function () {
 document.getElementById("departmentCount").textContent = departments.length;
 document.getElementById("doctorCount").textContent = doctors.length;
 
+// map i merr vetem vitet e pervojes, reduce i mbledh.
+const experienceYears = doctors.map(function (doctor) {
+  return doctor.experience;
+});
+
+const totalYears = experienceYears.reduce(function (sum, years) {
+  return sum + years;
+}, 0);
+
+const averageYears = Math.round(totalYears / doctors.length);
+document.getElementById("doctorCount").nextElementSibling.textContent =
+  "Mjekë, mesatarisht " + averageYears + " vjet përvojë";
+
 // ---------- Rreshti i mjekëve ----------
 
 const doctorRow = document.getElementById("doctorRow");
