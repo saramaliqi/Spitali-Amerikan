@@ -14,7 +14,16 @@ function createFaqItem(faq) {
   question.appendChild(sign);
 
   const answer = createTextElement("p", faq.answer, "faq-answer");
-  connectToggle(question, answer, sign, "+", "–");
+    // jQuery e hap dhe e mbyll pergjigjen me animacion.
+  $(question).on("click", function () {
+    $(answer).slideToggle(300);
+
+    if ($(sign).text() === "+") {
+      $(sign).text("−");
+    } else {
+      $(sign).text("+");
+    }
+  });
 
   item.appendChild(question);
   item.appendChild(answer);
