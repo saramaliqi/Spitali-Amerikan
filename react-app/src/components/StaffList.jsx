@@ -1,12 +1,15 @@
+import { Row, Col } from "react-bootstrap";
 import StaffCard from "./StaffCard.jsx";
 
 function StaffList({ doctors, siteUrl }) {
   return (
-    <div className="staff-grid">
+    <Row xs={1} sm={2} lg={3} xl={4} className="g-4">
       {doctors.map((doctor) => (
-        <StaffCard key={doctor.name} doctor={doctor} siteUrl={siteUrl} />
+        <Col key={doctor.name}>
+          <StaffCard doctor={doctor} siteUrl={siteUrl} />
+        </Col>
       ))}
-    </div>
+    </Row>
   );
 }
 
